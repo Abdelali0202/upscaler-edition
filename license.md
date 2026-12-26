@@ -159,4 +159,4 @@ stores them, and avoids upload time on large files.
 
 ---
 
-*upscaler-edition · Updated 2026-12-25 · Shared under the MIT License*
+*upscaler-edition · Updated 2026-12-26 · Shared under the MIT License*
